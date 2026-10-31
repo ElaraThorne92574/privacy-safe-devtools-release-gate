@@ -1,0 +1,19 @@
+# privacy-safe-devtools-release-gate
+
+> Hold failed healthtech builds and capture developer diagnostics under a feature flag.
+
+## What this repository proves
+
+User outcome: A typed release decision that holds failed builds and emits only allowlisted diagnostic context.
+Use case: flagged-build-diagnostics
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.flags.is_enabled`
+
+Infrai capabilities used: flags.is_enabled, errors.capture
+Runnable entry points: see README.md
+Verification sources: `test/release_gate.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
